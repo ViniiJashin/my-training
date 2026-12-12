@@ -1,0 +1,35 @@
+MY TRAINING — aplicativo instalável (PWA)
+
+ARQUIVOS
+- index.html: aplicativo.
+- manifest.webmanifest: identidade e configuração de instalação.
+- sw.js: cache básico para abrir o app offline após a primeira visita.
+- icons/: ícones PNG para Android/Chrome.
+
+PUBLICAR GRATUITAMENTE
+1. Crie um repositório no GitHub.
+2. Envie TODOS os arquivos e pastas desta pasta para a raiz do repositório.
+3. No GitHub, abra Settings > Pages.
+4. Em Build and deployment, selecione Deploy from a branch, escolha a branch principal (ou main) e a pasta /(root). Salve.
+5. Aguarde a publicação e abra o endereço HTTPS gerado no Google Chrome do celular.
+
+INSTALAR NO ANDROID
+1. No Chrome, abra o endereço publicado.
+2. Toque no menu ⋮.
+3. Escolha “Instalar app” (ou “Adicionar à tela inicial”, conforme a versão do Chrome).
+4. Confirme. O MY TRAINING aparecerá na tela inicial e abrirá em janela própria.
+5. Se o botão “Instalar” aparecer dentro do app, ele também pode iniciar a instalação quando o Chrome disponibilizar essa opção.
+
+GPS E MAPA
+- GPS exige HTTPS e permissão de localização.
+- Para maior confiabilidade, mantenha o app aberto e a tela ativa durante a corrida. O rastreamento em segundo plano/navegador fechado não é garantido.
+- O mapa depende de internet e do serviço Leaflet/OpenStreetMap. O registro GPS pode funcionar mesmo se o mapa não carregar.
+
+DADOS E PRIVACIDADE
+Os registros ficam armazenados localmente no navegador/aplicativo deste aparelho. Exporte um backup JSON regularmente. Limpar os dados do navegador ou desinstalar pode apagar registros locais; mantenha backups.
+
+RELATÓRIO PDF
+Abra a aba PDF, escolha o intervalo e toque em Imprimir / salvar PDF. No Android, selecione “Salvar como PDF” na janela de impressão/compartilhamento.
+
+OBSERVAÇÃO
+A instalação depende de publicação em endereço HTTPS; abrir o HTML diretamente pelo gerenciador de arquivos não instala o PWA. O app não envia os registros para um servidor.
